@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Masterossss"
+  },
+  "description": "An evidence-grounded video analysis and procedural recreation workflow for reference motion graphics.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Productivity",
+        "composerIcon": "assets/icon.svg",
+        "defaultPrompt": [
+          "分析我提供的视频，输出带时间戳和证据的分镜及重点量化。",
+          "自选一个20秒片段，用HTML/SVG独立复刻并导出MP4。",
+          "对拍原片和复刻，逐帧定位差异并完成回归验收。"
+        ],
+        "developerName": "Master",
+        "displayName": "比特新语 · 视频复刻实验室",
+        "logo": "assets/icon.svg",
+        "longDescription": "逐片取证、镜头与动画拆解、程序化 SVG/Canvas 复刻、确定性逐帧导出及原片对拍。内置可运行的 FFmpeg/Node.js 辅助脚本与视觉机制手册。使用用户授权提供的素材；不会自动获取原片，也不会依赖固定电脑路径。",
+        "shortDescription": "视频拆解、动画复刻与对拍"
+      }
+    }
+  },
+  "name": "bitxinyu-video-lab",
+  "version": "1.1.0"
+}
